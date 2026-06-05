@@ -1,0 +1,23 @@
+# Dataset — downloaded from Kaggle at runtime, not committed
+dataset/
+dataset_split/
+*.zip
+
+# Kaggle credentials — NEVER commit
+kaggle.json
+.kaggle/
+
+# Training artifacts
+best_model.keras
+*.h5
+checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
